@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# --- DATA FILES (IGNORE ALL) ---
+*.npy
+*.pth
+*.sgy
+*.segy
+data/
+
+# --- RESULTS (IGNORE ALL) ---
+results/
+
+# System files
+__pycache__/
+.DS_Store
